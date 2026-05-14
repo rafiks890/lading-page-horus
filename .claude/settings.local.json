@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\PROJETOS\\\\LANDING-PAGE-HORUS *)",
+      "PowerShell(Get-ChildItem -Recurse -File \"C:\\\\PROJETOS\\\\LANDING-PAGE-HORUS\" | Where-Object { $_.FullName -notmatch 'node_modules' } | ForEach-Object { $_.FullName.Replace\\('C:\\\\PROJETOS\\\\LANDING-PAGE-HORUS\\\\', ''\\) })",
+      "PowerShell(Get-Command *)",
+      "PowerShell(npm *)",
+      "PowerShell(Get-ChildItem -Force -Recurse -Path app, components, lib | Where-Object { -not $_.PSIsContainer } | Select-Object FullName, Length | Format-Table -AutoSize)",
+      "Bash(npx --no-install next build)",
+      "Bash(npm run *)"
+    ]
+  }
+}
